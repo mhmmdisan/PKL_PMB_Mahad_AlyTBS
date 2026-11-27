@@ -1,0 +1,136 @@
+body {
+    background: linear-gradient(rgba(0, 77, 107, 0.699), rgba(0, 0, 0, 0.87)), url('../img/gedung-tbs.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    backdrop-filter: blur(2px);
+    padding: none;
+
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: none;
+}
+
+.card-login {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+
+}
+
+
+.pengantar {
+    width: 40%;
+    color: #fff;
+    /* background-color: salmon; */
+}
+
+.pengantar p {
+    font-size: 14px;
+    font-style: italic;
+    text-indent: 40px;
+    position: relative;
+}
+
+.pengantar p::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 2px;
+    background-color: rgb(255, 255, 255);
+    top: -2px;
+    left: 50px;
+    border-radius: 10px;
+    animation: animasiKotak 4s ease infinite alternate forwards;
+
+}
+
+@keyframes animasiKotak {
+    0% {
+        left: 20px;
+        width: 100px;
+    }
+
+    /* 50% {
+        left: 100px;
+    } */
+
+    100% {
+        left: 350px;
+        background-color: #4E73DE;
+    }
+
+}
+
+.input-con {
+    position: relative;
+}
+
+
+.input-con #icon-inp {
+    position: absolute;
+    left: 14px;
+    line-height: 40px;
+    color: #858796;
+    font-size: 14px
+}
+
+.input-con:focus-within #icon-inp {
+    color: #4E73DE;
+}
+
+.input-con .form-control-user-me {
+    height: 40px;
+    border-radius: 11px;
+    font-size: 13px;
+    padding-left: 34px;
+}
+
+.input-con .form-control-user-me:focus {
+    /* outline: 2px solid #4e72de1c; */
+    /* box-shadow: 0 0 10px #4e72de83; */
+    box-shadow: none;
+}
+
+.input-con #icon-eye {
+    position: absolute;
+    right: 14px;
+    line-height: 40px;
+    color: #858796;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-user-me {
+    height: 40px;
+    border-radius: 11px;
+    font-size: 13px;
+}
+
+
+
+@media (max-width: 750px) {
+
+    .card-login {
+        width: 50%;
+    }
+}
+@media (max-width: 700px) {
+
+    .pengantar {
+        display: none;
+    }
+
+    .card-login {
+        width: 400px;
+
+    }
+}
+
+
